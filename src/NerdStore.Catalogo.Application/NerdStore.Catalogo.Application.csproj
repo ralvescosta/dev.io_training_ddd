@@ -10,7 +10,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="automapper" Version="8.1.1" />
+    <PackageReference Include="automapper" Version="15.1.1" />
   </ItemGroup>
 
 </Project>
